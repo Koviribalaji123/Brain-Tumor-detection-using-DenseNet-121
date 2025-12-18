@@ -1,0 +1,9 @@
+torch
+torchvision
+streamlit
+pillow
+numpy
+opencv-python
+matplotlib
+scikit-learn
+seaborn
